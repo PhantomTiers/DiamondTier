@@ -295,7 +295,8 @@
     {"name":"Zculki","region":"AS","tiers":{"mace":"LT5"},"edited":{"mace":1795950582280}},
     {"name":"Amaaew","region":"AS","tiers":{"sword":"HT5"},"edited":{"sword":1796025138777}},
     {"name":"Larcusthefallen","region":"AS","tiers":{"sword":"HT5"},"edited":{"sword":1796043076915}},
-    {"name":"IamBu","region":"AS","tiers":{"sword":"LT4"},"edited":{"sword":1796214583335}}
+    {"name":"IamBu","region":"AS","tiers":{"sword":"LT4"},"edited":{"sword":1796214583335}},
+    {"name":"Asdelion","region":"EU","tiers":{"mace":"LT3"},"edited":{"mace":1796316760680}}
   ],
   "updates": [],
   "tournaments": [],
