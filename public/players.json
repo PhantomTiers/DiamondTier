@@ -297,12 +297,13 @@
     {"name":"Larcusthefallen","region":"AS","tiers":{"sword":"HT5"},"edited":{"sword":1796043076915}},
     {"name":"IamBu","region":"AS","tiers":{"sword":"LT4"},"edited":{"sword":1796214583335}},
     {"name":"Asdelion","region":"EU","tiers":{"mace":"LT3"},"edited":{"mace":1796316760680}},
-    {"name":"DinnerMyBone","region":"AS","tiers":{"smp":"LT4"},"edited":{"smp":1796385508327}}
+    {"name":"DinnerMyBone","region":"AS","tiers":{"smp":"LT4"},"edited":{"smp":1796385508327}},
+    {"name":"leow0okkkkk","region":"EU","tiers":{"mace":"LT5"},"edited":{"mace":1796483005809}}
   ],
   "updates": [],
   "tournaments": [],
   "subtiers": [],
   "tags": {"oLineage":"Creator"},
   "display": {},
-  "testers": [{"name":"xyzKillerxyz","tests":16,"modes":{"nethpot":3,"dsmp":5,"smp":5,"sword":3}},{"name":"Swlghty","tests":13,"modes":{"mace":11,"sword":2}},{"name":"oLineage","tests":9,"modes":{"crystal":3,"diapot":1,"sword":3}},{"name":"ItzWokenMC","tests":8,"modes":{"sword":8}},{"name":"EggyWInnerAltAcc","tests":6,"modes":{"crystal":6}},{"name":"VoidN","tests":5,"modes":{"uhc":4,"sword":1}},{"name":"Its_Kaido","tests":3,"modes":{"mace":3}},{"name":"_Venji","tests":3,"modes":{"mace":3}},{"name":"mentally unstable tranny bitch","tests":2,"modes":{"crystal":2}},{"name":"ItzRealSasuke","tests":1,"modes":{}},{"name":"AnimeThighs","tests":1,"modes":{"smp":1}},{"name":"LOA","tests":1,"modes":{"dsmp":1}},{"name":"teqila","tests":1,"modes":{"sword":1}},{"name":"chungtheching","tests":1,"modes":{"smp":1}}]
+  "testers": [{"name":"xyzKillerxyz","tests":16,"modes":{"nethpot":3,"dsmp":5,"smp":5,"sword":3}},{"name":"Swlghty","tests":13,"modes":{"mace":11,"sword":2}},{"name":"oLineage","tests":9,"modes":{"crystal":3,"diapot":1,"sword":3}},{"name":"ItzWokenMC","tests":8,"modes":{"sword":8}},{"name":"EggyWInnerAltAcc","tests":6,"modes":{"crystal":6}},{"name":"VoidN","tests":5,"modes":{"uhc":4,"sword":1}},{"name":"Its_Kaido","tests":3,"modes":{"mace":3}},{"name":"_Venji","tests":3,"modes":{"mace":3}},{"name":"mentally unstable tranny bitch","tests":2,"modes":{"crystal":2}},{"name":"ItzRealSasuke","tests":1,"modes":{}},{"name":"AnimeThighs","tests":1,"modes":{"smp":1}},{"name":"LOA","tests":1,"modes":{"dsmp":1}},{"name":"teqila","tests":1,"modes":{"sword":1}},{"name":"chungtheching","tests":1,"modes":{"smp":1}},{"name":"el_wabna","tests":1,"modes":{"mace":1}}]
 }
