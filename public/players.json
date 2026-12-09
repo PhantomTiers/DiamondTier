@@ -271,7 +271,7 @@
     {"name":"Zephyrfox","region":"AS","tiers":{"sword":"HT5"}},
     {"name":"ZYV1N","region":"AS","tiers":{"crystal":"LT3","dsmp":"LT4","nethpot":"HT4"}},
     {"name":"fourtlez","region":"EU","tiers":{"diapot":"LT4"},"edited":{"diapot":1795210092662}},
-    {"name":"ItzWokenMC","tiers":{"sword":"LT3","uhc":"LT3","mace":"LT5"},"edited":{"sword":1795225075064,"uhc":1795407212350,"mace":1795430957875},"region":"AS","regionSet":1},
+    {"name":"ItzWokenMC","tiers":{"sword":"LT3","uhc":"LT3","mace":"LT3"},"edited":{"sword":1795225075064,"uhc":1795407212350,"mace":1796816957950},"region":"AS","regionSet":1},
     {"name":"AnimeThighs","region":"AS","tiers":{"uhc":"LT4","mace":"HT5"},"edited":{"uhc":1795245978931,"mace":1795325601758}},
     {"name":"el_wabna","region":"EU","tiers":{"mace":"LT3"},"edited":{"mace":1795285890148}},
     {"name":"abedz1","region":"EU","tiers":{"sword":"LT4"},"edited":{"sword":1795305391481}},
@@ -307,5 +307,5 @@
   "subtiers": [],
   "tags": {"oLineage":"Creator"},
   "display": {},
-  "testers": [{"name":"xyzKillerxyz","tests":16,"modes":{"nethpot":3,"dsmp":5,"smp":5,"sword":3}},{"name":"Swlghty","tests":13,"modes":{"mace":11,"sword":2}},{"name":"oLineage","tests":9,"modes":{"crystal":3,"diapot":1,"sword":3}},{"name":"EggyWInnerAltAcc","tests":9,"modes":{"crystal":9}},{"name":"ItzWokenMC","tests":8,"modes":{"sword":8}},{"name":"VoidN","tests":5,"modes":{"uhc":4,"sword":1}},{"name":"Its_Kaido","tests":3,"modes":{"mace":3}},{"name":"_Venji","tests":3,"modes":{"mace":3}},{"name":"mentally unstable tranny bitch","tests":2,"modes":{"crystal":2}},{"name":"el_wabna","tests":2,"modes":{"mace":2}},{"name":"ItzRealSasuke","tests":1,"modes":{}},{"name":"AnimeThighs","tests":1,"modes":{"smp":1}},{"name":"LOA","tests":1,"modes":{"dsmp":1}},{"name":"teqila","tests":1,"modes":{"sword":1}},{"name":"chungtheching","tests":1,"modes":{"smp":1}}]
+  "testers": [{"name":"xyzKillerxyz","tests":16,"modes":{"nethpot":3,"dsmp":5,"smp":5,"sword":3}},{"name":"Swlghty","tests":14,"modes":{"mace":12,"sword":2}},{"name":"oLineage","tests":9,"modes":{"crystal":3,"diapot":1,"sword":3}},{"name":"EggyWInnerAltAcc","tests":9,"modes":{"crystal":9}},{"name":"ItzWokenMC","tests":8,"modes":{"sword":8}},{"name":"VoidN","tests":5,"modes":{"uhc":4,"sword":1}},{"name":"Its_Kaido","tests":3,"modes":{"mace":3}},{"name":"_Venji","tests":3,"modes":{"mace":3}},{"name":"mentally unstable tranny bitch","tests":2,"modes":{"crystal":2}},{"name":"el_wabna","tests":2,"modes":{"mace":2}},{"name":"ItzRealSasuke","tests":1,"modes":{}},{"name":"AnimeThighs","tests":1,"modes":{"smp":1}},{"name":"LOA","tests":1,"modes":{"dsmp":1}},{"name":"teqila","tests":1,"modes":{"sword":1}},{"name":"chungtheching","tests":1,"modes":{"smp":1}}]
 }
