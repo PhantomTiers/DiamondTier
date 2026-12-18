@@ -2,7 +2,7 @@
   "rename": {
     "runsz": "ImUnsolved",
     "Blusped": "oLineage",
-    "sssap": "sapstruth",
+    "sssap": "xipk",
     "ary3n12years": "bbycatt",
     "ary3n12yearsold": "bbycatt",
     "ary3n12yearsold_": "bbycatt",
@@ -30,7 +30,8 @@
     "AkbarRrGaming": "MabaUnpam",
     "Shoouyoo": "sho0",
     "urcatlovhiraraa": "bbycatt",
-    "urcatsrosie": "bbycatt"
+    "urcatsrosie": "bbycatt",
+    "sapstruth": "xipk"
   },
   "remove": [
     "Larpitylarpic"
@@ -38,7 +39,7 @@
   "regions": {
     "oLineage": "NA",
     "Crifies": "NA",
-    "sapstruth": "NA"
+    "xipk": "NA"
   },
   "tags": {
     "oLineage": "Creator"
